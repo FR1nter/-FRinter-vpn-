@@ -1,6 +1,6 @@
 #profile-title: 🅸 FRinter • FREE ⚡️
 #profile-update-interval: 1
-#support-url: https://t.me/ixmimxi
+#support-url:
 #profile-web-page-url: https://fr1nter.github.io/VPN/
 #announce: Не работают сервера? 🔄 Обновите                                                                                                                              🎁 Обход глушилок — безлимит 📶 ⚡ 
 #subscription-userinfo:
